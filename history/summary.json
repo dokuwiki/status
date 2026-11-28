@@ -4,19 +4,19 @@
     "url": "https://www.dokuwiki.org",
     "icon": "https://icons.duckduckgo.com/ip3/www.dokuwiki.org.ico",
     "slug": "wiki",
-    "status": "up",
+    "status": "down",
     "uptime": "98.12%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "97.29%",
-    "uptimeMonth": "91.75%",
+    "uptimeDay": "97.94%",
+    "uptimeWeek": "97.00%",
+    "uptimeMonth": "91.69%",
     "uptimeYear": "97.18%",
     "time": 1211,
     "timeDay": 1327,
     "timeWeek": 1162,
     "timeMonth": 1118,
-    "timeYear": 1239,
+    "timeYear": 1240,
     "dailyMinutesDown": {
-      "2026-08-15": 162,
+      "2026-08-15": 127,
       "2026-08-16": 158,
       "2026-08-17": 290,
       "2026-08-18": 183,
@@ -78,7 +78,8 @@
       "2026-11-11": 479,
       "2026-11-24": 211,
       "2026-11-26": 31,
-      "2026-11-27": 31
+      "2026-11-27": 31,
+      "2026-11-28": 30
     }
   },
   {
@@ -86,11 +87,11 @@
     "url": "https://forum.dokuwiki.org",
     "icon": "https://icons.duckduckgo.com/ip3/forum.dokuwiki.org.ico",
     "slug": "forum",
-    "status": "up",
+    "status": "down",
     "uptime": "98.18%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "97.44%",
-    "uptimeMonth": "91.91%",
+    "uptimeDay": "98.27%",
+    "uptimeWeek": "97.19%",
+    "uptimeMonth": "91.85%",
     "uptimeYear": "97.27%",
     "time": 1108,
     "timeDay": 1117,
@@ -98,7 +99,7 @@
     "timeMonth": 1039,
     "timeYear": 1111,
     "dailyMinutesDown": {
-      "2026-08-15": 142,
+      "2026-08-15": 112,
       "2026-08-16": 138,
       "2026-08-17": 270,
       "2026-08-18": 158,
@@ -160,7 +161,8 @@
       "2026-11-11": 474,
       "2026-11-24": 206,
       "2026-11-26": 26,
-      "2026-11-27": 26
+      "2026-11-27": 26,
+      "2026-11-28": 25
     }
   },
   {
@@ -168,19 +170,19 @@
     "url": "https://download.dokuwiki.org",
     "icon": "https://icons.duckduckgo.com/ip3/download.dokuwiki.org.ico",
     "slug": "download",
-    "status": "up",
+    "status": "down",
     "uptime": "98.24%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "97.58%",
-    "uptimeMonth": "92.06%",
+    "uptimeDay": "98.60%",
+    "uptimeWeek": "97.38%",
+    "uptimeMonth": "92.02%",
     "uptimeYear": "97.36%",
-    "time": 752,
+    "time": 753,
     "timeDay": 793,
     "timeWeek": 706,
     "timeMonth": 686,
     "timeYear": 754,
     "dailyMinutesDown": {
-      "2026-08-15": 122,
+      "2026-08-15": 97,
       "2026-08-16": 118,
       "2026-08-17": 250,
       "2026-08-18": 133,
@@ -242,7 +244,8 @@
       "2026-11-11": 469,
       "2026-11-24": 201,
       "2026-11-26": 22,
-      "2026-11-27": 21
+      "2026-11-27": 21,
+      "2026-11-28": 20
     }
   },
   {
@@ -250,11 +253,11 @@
     "url": "https://translate.dokuwiki.org",
     "icon": "https://icons.duckduckgo.com/ip3/translate.dokuwiki.org.ico",
     "slug": "translate",
-    "status": "up",
-    "uptime": "98.30%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "97.72%",
-    "uptimeMonth": "92.22%",
+    "status": "down",
+    "uptime": "98.31%",
+    "uptimeDay": "98.93%",
+    "uptimeWeek": "97.57%",
+    "uptimeMonth": "92.18%",
     "uptimeYear": "97.45%",
     "time": 1096,
     "timeDay": 1133,
@@ -262,7 +265,7 @@
     "timeMonth": 1022,
     "timeYear": 1097,
     "dailyMinutesDown": {
-      "2026-08-15": 104,
+      "2026-08-15": 83,
       "2026-08-16": 99,
       "2026-08-17": 233,
       "2026-08-18": 108,
@@ -324,7 +327,8 @@
       "2026-11-11": 464,
       "2026-11-24": 196,
       "2026-11-26": 17,
-      "2026-11-27": 17
+      "2026-11-27": 17,
+      "2026-11-28": 15
     }
   },
   {
@@ -332,19 +336,18 @@
     "url": "https://irc.dokuwiki.org/",
     "icon": "https://icons.duckduckgo.com/ip3/irc.dokuwiki.org.ico",
     "slug": "irc-log",
-    "status": "up",
+    "status": "down",
     "uptime": "98.19%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "98.10%",
-    "uptimeMonth": "92.45%",
+    "uptimeDay": "99.26%",
+    "uptimeWeek": "97.99%",
+    "uptimeMonth": "92.43%",
     "uptimeYear": "97.32%",
     "time": 770,
     "timeDay": 634,
     "timeWeek": 632,
     "timeMonth": 662,
-    "timeYear": 770,
+    "timeYear": 769,
     "dailyMinutesDown": {
-      "2026-07-29": 39,
       "2026-07-30": 148,
       "2026-07-31": 132,
       "2026-08-02": 153,
@@ -417,7 +420,8 @@
       "2026-11-05": 311,
       "2026-11-08": 386,
       "2026-11-11": 460,
-      "2026-11-24": 192
+      "2026-11-24": 192,
+      "2026-11-28": 11
     }
   },
   {
@@ -425,19 +429,18 @@
     "url": "https://codesearch.dokuwiki.org/",
     "icon": "https://icons.duckduckgo.com/ip3/codesearch.dokuwiki.org.ico",
     "slug": "code-search",
-    "status": "up",
+    "status": "down",
     "uptime": "98.19%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "98.15%",
-    "uptimeMonth": "92.12%",
-    "uptimeYear": "97.28%",
+    "uptimeDay": "99.59%",
+    "uptimeWeek": "98.09%",
+    "uptimeMonth": "92.11%",
+    "uptimeYear": "97.29%",
     "time": 986,
     "timeDay": 1274,
     "timeWeek": 1076,
     "timeMonth": 1026,
     "timeYear": 991,
     "dailyMinutesDown": {
-      "2026-07-26": 33,
       "2026-07-27": 325,
       "2026-07-29": 178,
       "2026-07-30": 144,
@@ -513,7 +516,8 @@
       "2026-11-05": 306,
       "2026-11-08": 381,
       "2026-11-11": 455,
-      "2026-11-24": 187
+      "2026-11-24": 187,
+      "2026-11-28": 6
     }
   },
   {
@@ -521,19 +525,18 @@
     "url": "https://pluginwiz.dokuwiki.org/",
     "icon": "https://icons.duckduckgo.com/ip3/pluginwiz.dokuwiki.org.ico",
     "slug": "plugin-wizard",
-    "status": "up",
-    "uptime": "98.17%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "98.20%",
+    "status": "down",
+    "uptime": "98.18%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "98.18%",
     "uptimeMonth": "92.69%",
-    "uptimeYear": "97.29%",
-    "time": 567,
+    "uptimeYear": "97.31%",
+    "time": 570,
     "timeDay": 808,
     "timeWeek": 537,
     "timeMonth": 523,
-    "timeYear": 571,
+    "timeYear": 572,
     "dailyMinutesDown": {
-      "2026-07-22": 100,
       "2026-07-24": 171,
       "2026-07-25": 394,
       "2026-07-26": 85,
@@ -611,7 +614,8 @@
       "2026-11-05": 301,
       "2026-11-08": 376,
       "2026-11-11": 450,
-      "2026-11-24": 182
+      "2026-11-24": 182,
+      "2026-11-28": 1
     }
   },
   {
