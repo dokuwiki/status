@@ -7,9 +7,9 @@
     "status": "down",
     "uptime": "97.55%",
     "uptimeDay": "50.93%",
-    "uptimeWeek": "88.10%",
-    "uptimeMonth": "86.94%",
-    "uptimeYear": "96.21%",
+    "uptimeWeek": "87.49%",
+    "uptimeMonth": "86.80%",
+    "uptimeYear": "96.19%",
     "time": 1257,
     "timeDay": 872,
     "timeWeek": 1041,
@@ -86,7 +86,7 @@
       "2026-12-06": 751,
       "2026-12-07": 110,
       "2026-12-15": 1170,
-      "2026-12-16": 30
+      "2026-12-16": 92
     }
   },
   {
@@ -95,11 +95,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/forum.dokuwiki.org.ico",
     "slug": "forum",
     "status": "down",
-    "uptime": "97.61%",
+    "uptime": "97.60%",
     "uptimeDay": "51.26%",
-    "uptimeWeek": "88.20%",
-    "uptimeMonth": "87.06%",
-    "uptimeYear": "96.30%",
+    "uptimeWeek": "87.58%",
+    "uptimeMonth": "86.92%",
+    "uptimeYear": "96.28%",
     "time": 1111,
     "timeDay": 1111,
     "timeWeek": 1096,
@@ -176,7 +176,7 @@
       "2026-12-06": 742,
       "2026-12-07": 110,
       "2026-12-15": 1165,
-      "2026-12-16": 25
+      "2026-12-16": 87
     }
   },
   {
@@ -185,11 +185,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/download.dokuwiki.org.ico",
     "slug": "download",
     "status": "down",
-    "uptime": "97.67%",
+    "uptime": "97.66%",
     "uptimeDay": "51.60%",
-    "uptimeWeek": "88.29%",
-    "uptimeMonth": "87.19%",
-    "uptimeYear": "96.39%",
+    "uptimeWeek": "87.68%",
+    "uptimeMonth": "87.04%",
+    "uptimeYear": "96.38%",
     "time": 752,
     "timeDay": 638,
     "timeWeek": 635,
@@ -266,7 +266,7 @@
       "2026-12-06": 732,
       "2026-12-07": 110,
       "2026-12-15": 1160,
-      "2026-12-16": 20
+      "2026-12-16": 82
     }
   },
   {
@@ -275,11 +275,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/translate.dokuwiki.org.ico",
     "slug": "translate",
     "status": "down",
-    "uptime": "97.73%",
+    "uptime": "97.72%",
     "uptimeDay": "51.94%",
-    "uptimeWeek": "88.39%",
-    "uptimeMonth": "87.31%",
-    "uptimeYear": "96.48%",
+    "uptimeWeek": "87.77%",
+    "uptimeMonth": "87.16%",
+    "uptimeYear": "96.47%",
     "time": 1098,
     "timeDay": 955,
     "timeWeek": 984,
@@ -356,7 +356,7 @@
       "2026-12-06": 722,
       "2026-12-07": 110,
       "2026-12-15": 1155,
-      "2026-12-16": 15
+      "2026-12-16": 77
     }
   },
   {
@@ -365,16 +365,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/irc.dokuwiki.org.ico",
     "slug": "irc-log",
     "status": "down",
-    "uptime": "97.66%",
+    "uptime": "97.65%",
     "uptimeDay": "52.27%",
-    "uptimeWeek": "88.48%",
-    "uptimeMonth": "87.51%",
-    "uptimeYear": "96.41%",
+    "uptimeWeek": "87.87%",
+    "uptimeMonth": "87.37%",
+    "uptimeYear": "96.40%",
     "time": 766,
     "timeDay": 636,
     "timeWeek": 637,
     "timeMonth": 661,
-    "timeYear": 766,
+    "timeYear": 765,
     "dailyMinutesDown": {
       "2026-08-04": 178,
       "2026-08-05": 44,
@@ -454,7 +454,7 @@
       "2026-12-07": 110,
       "2026-12-06": 701,
       "2026-12-15": 1150,
-      "2026-12-16": 11
+      "2026-12-16": 73
     }
   },
   {
@@ -465,9 +465,9 @@
     "status": "down",
     "uptime": "97.70%",
     "uptimeDay": "52.61%",
-    "uptimeWeek": "88.58%",
-    "uptimeMonth": "87.59%",
-    "uptimeYear": "96.44%",
+    "uptimeWeek": "87.96%",
+    "uptimeMonth": "87.45%",
+    "uptimeYear": "96.43%",
     "time": 995,
     "timeDay": 1108,
     "timeWeek": 1026,
@@ -555,7 +555,7 @@
       "2026-12-07": 110,
       "2026-12-06": 696,
       "2026-12-15": 1146,
-      "2026-12-16": 6
+      "2026-12-16": 68
     }
   },
   {
@@ -566,9 +566,9 @@
     "status": "down",
     "uptime": "97.66%",
     "uptimeDay": "52.94%",
-    "uptimeWeek": "88.67%",
-    "uptimeMonth": "87.68%",
-    "uptimeYear": "96.42%",
+    "uptimeWeek": "88.06%",
+    "uptimeMonth": "87.54%",
+    "uptimeYear": "96.41%",
     "time": 572,
     "timeDay": 489,
     "timeWeek": 457,
@@ -660,7 +660,7 @@
       "2026-12-07": 110,
       "2026-12-06": 691,
       "2026-12-15": 1141,
-      "2026-12-16": 1
+      "2026-12-16": 63
     }
   },
   {
