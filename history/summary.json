@@ -4,16 +4,16 @@
     "url": "https://www.dokuwiki.org",
     "icon": "https://icons.duckduckgo.com/ip3/www.dokuwiki.org.ico",
     "slug": "wiki",
-    "status": "down",
-    "uptime": "97.44%",
-    "uptimeDay": "97.96%",
-    "uptimeWeek": "89.30%",
-    "uptimeMonth": "83.72%",
-    "uptimeYear": "95.96%",
+    "status": "up",
+    "uptime": "97.39%",
+    "uptimeDay": "69.41%",
+    "uptimeWeek": "85.97%",
+    "uptimeMonth": "82.78%",
+    "uptimeYear": "95.88%",
     "time": 1259,
-    "timeDay": 1080,
-    "timeWeek": 1162,
-    "timeMonth": 1133,
+    "timeDay": 1084,
+    "timeWeek": 1154,
+    "timeMonth": 1131,
     "timeYear": 1062,
     "dailyMinutesDown": {
       "2026-08-18": 136,
@@ -91,7 +91,7 @@
       "2026-12-19": 19,
       "2026-12-21": 444,
       "2026-12-22": 218,
-      "2026-12-25": 29
+      "2026-12-25": 440
     }
   },
   {
@@ -99,16 +99,16 @@
     "url": "https://forum.dokuwiki.org",
     "icon": "https://icons.duckduckgo.com/ip3/forum.dokuwiki.org.ico",
     "slug": "forum",
-    "status": "down",
-    "uptime": "97.49%",
-    "uptimeDay": "98.28%",
-    "uptimeWeek": "89.54%",
-    "uptimeMonth": "83.88%",
-    "uptimeYear": "96.05%",
-    "time": 1111,
-    "timeDay": 996,
-    "timeWeek": 1025,
-    "timeMonth": 1034,
+    "status": "up",
+    "uptime": "97.45%",
+    "uptimeDay": "69.75%",
+    "uptimeWeek": "86.16%",
+    "uptimeMonth": "82.95%",
+    "uptimeYear": "95.97%",
+    "time": 1110,
+    "timeDay": 982,
+    "timeWeek": 1019,
+    "timeMonth": 1032,
     "timeYear": 1100,
     "dailyMinutesDown": {
       "2026-08-18": 116,
@@ -186,7 +186,7 @@
       "2026-12-19": 14,
       "2026-12-21": 434,
       "2026-12-22": 218,
-      "2026-12-25": 25
+      "2026-12-25": 436
     }
   },
   {
@@ -194,15 +194,15 @@
     "url": "https://download.dokuwiki.org",
     "icon": "https://icons.duckduckgo.com/ip3/download.dokuwiki.org.ico",
     "slug": "download",
-    "status": "down",
-    "uptime": "97.55%",
-    "uptimeDay": "98.61%",
-    "uptimeWeek": "89.78%",
-    "uptimeMonth": "84.05%",
-    "uptimeYear": "96.14%",
+    "status": "up",
+    "uptime": "97.50%",
+    "uptimeDay": "70.08%",
+    "uptimeWeek": "86.35%",
+    "uptimeMonth": "83.11%",
+    "uptimeYear": "96.06%",
     "time": 752,
-    "timeDay": 570,
-    "timeWeek": 697,
+    "timeDay": 648,
+    "timeWeek": 700,
     "timeMonth": 714,
     "timeYear": 743,
     "dailyMinutesDown": {
@@ -281,7 +281,7 @@
       "2026-12-19": 9,
       "2026-12-21": 424,
       "2026-12-22": 218,
-      "2026-12-25": 20
+      "2026-12-25": 431
     }
   },
   {
@@ -289,15 +289,15 @@
     "url": "https://translate.dokuwiki.org",
     "icon": "https://icons.duckduckgo.com/ip3/translate.dokuwiki.org.ico",
     "slug": "translate",
-    "status": "down",
-    "uptime": "97.61%",
-    "uptimeDay": "98.94%",
-    "uptimeWeek": "90.01%",
-    "uptimeMonth": "84.21%",
-    "uptimeYear": "96.23%",
+    "status": "up",
+    "uptime": "97.56%",
+    "uptimeDay": "70.42%",
+    "uptimeWeek": "86.54%",
+    "uptimeMonth": "83.28%",
+    "uptimeYear": "96.15%",
     "time": 1099,
-    "timeDay": 902,
-    "timeWeek": 1104,
+    "timeDay": 984,
+    "timeWeek": 1100,
     "timeMonth": 1092,
     "timeYear": 1099,
     "dailyMinutesDown": {
@@ -376,7 +376,7 @@
       "2026-12-19": 4,
       "2026-12-21": 414,
       "2026-12-22": 218,
-      "2026-12-25": 15
+      "2026-12-25": 426
     }
   },
   {
@@ -384,16 +384,16 @@
     "url": "https://irc.dokuwiki.org/",
     "icon": "https://icons.duckduckgo.com/ip3/irc.dokuwiki.org.ico",
     "slug": "irc-log",
-    "status": "down",
-    "uptime": "97.55%",
-    "uptimeDay": "99.27%",
-    "uptimeWeek": "90.37%",
-    "uptimeMonth": "84.49%",
-    "uptimeYear": "96.19%",
+    "status": "up",
+    "uptime": "97.50%",
+    "uptimeDay": "70.75%",
+    "uptimeWeek": "86.85%",
+    "uptimeMonth": "83.55%",
+    "uptimeYear": "96.11%",
     "time": 766,
-    "timeDay": 533,
-    "timeWeek": 713,
-    "timeMonth": 686,
+    "timeDay": 672,
+    "timeWeek": 724,
+    "timeMonth": 690,
     "timeYear": 763,
     "dailyMinutesDown": {
       "2026-08-07": 87,
@@ -476,7 +476,7 @@
       "2026-12-20": 95,
       "2026-12-22": 218,
       "2026-12-21": 393,
-      "2026-12-25": 11
+      "2026-12-25": 421
     }
   },
   {
@@ -484,17 +484,17 @@
     "url": "https://codesearch.dokuwiki.org/",
     "icon": "https://icons.duckduckgo.com/ip3/codesearch.dokuwiki.org.ico",
     "slug": "code-search",
-    "status": "down",
-    "uptime": "97.60%",
-    "uptimeDay": "99.60%",
-    "uptimeWeek": "90.56%",
-    "uptimeMonth": "84.61%",
-    "uptimeYear": "96.22%",
+    "status": "up",
+    "uptime": "97.55%",
+    "uptimeDay": "71.09%",
+    "uptimeWeek": "86.99%",
+    "uptimeMonth": "83.67%",
+    "uptimeYear": "96.14%",
     "time": 998,
-    "timeDay": 936,
-    "timeWeek": 1109,
-    "timeMonth": 1112,
-    "timeYear": 994,
+    "timeDay": 1017,
+    "timeWeek": 1108,
+    "timeMonth": 1111,
+    "timeYear": 995,
     "dailyMinutesDown": {
       "2026-08-05": 39,
       "2026-08-06": 72,
@@ -579,7 +579,7 @@
       "2026-12-20": 90,
       "2026-12-22": 218,
       "2026-12-21": 388,
-      "2026-12-25": 6
+      "2026-12-25": 416
     }
   },
   {
@@ -587,16 +587,16 @@
     "url": "https://pluginwiz.dokuwiki.org/",
     "icon": "https://icons.duckduckgo.com/ip3/pluginwiz.dokuwiki.org.ico",
     "slug": "plugin-wizard",
-    "status": "down",
-    "uptime": "97.59%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "90.75%",
-    "uptimeMonth": "84.73%",
-    "uptimeYear": "96.25%",
+    "status": "up",
+    "uptime": "97.54%",
+    "uptimeDay": "71.42%",
+    "uptimeWeek": "87.14%",
+    "uptimeMonth": "83.79%",
+    "uptimeYear": "96.17%",
     "time": 571,
-    "timeDay": 428,
-    "timeWeek": 503,
-    "timeMonth": 520,
+    "timeDay": 451,
+    "timeWeek": 499,
+    "timeMonth": 519,
     "timeYear": 572,
     "dailyMinutesDown": {
       "2026-07-29": 29,
@@ -687,7 +687,7 @@
       "2026-12-20": 85,
       "2026-12-22": 218,
       "2026-12-21": 383,
-      "2026-12-25": 1
+      "2026-12-25": 411
     }
   },
   {
